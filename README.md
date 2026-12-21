@@ -60,6 +60,7 @@ The phone version is built the same way from `cheatsheet/cheatsheet-mobile.html`
 >
 > - **License:** [GNU AGPL v3.0 or later](LICENSE). See also [learnlinuxforwork.com/license](https://learnlinuxforwork.com/license).
 > - **Terms and conditions:** by using this project you agree to the [Learn Linux for Work terms](https://learnlinuxforwork.com/terms).
+> - **No NSFW use:** Learn Linux For Work content, including this guide, the cheat sheets, the Learn Linux For Work name and logo, our GitHub repositories and our YouTube videos, may not be used on, linked from or embedded in any site that promotes NSFW (not safe for work) content.
 > - **Support:** [Support Learn Linux for Work](https://pay.sheastech.io/b/aEU039dindBv6UU14l). An open source project of Shea's Tech, LLC.
 
 © 2026 Learn Linux For Work
