@@ -32,8 +32,11 @@ body{margin:0;background:#050607}
 .llfw .read{max-width:760px}
 .llfw .top{display:flex;align-items:center;gap:12px;padding:14px max(5vw,16px);border-bottom:1px solid var(--line)}
 .llfw .top img{width:40px;height:40px}
-.llfw .top b{font-family:"Chakra Petch",sans-serif;font-weight:700;font-size:20px;letter-spacing:.02em;color:#00f5ff;text-shadow:0 0 10px #00f5ff,0 0 20px #00f5ff,0 0 40px #00f5ff80}
-html[data-theme=light] .llfw .top b{color:#06716b;text-shadow:0 0 10px #00f5ff80,0 0 22px #00f5ff40}
+.llfw .top b{font-family:"Chakra Petch",sans-serif;font-weight:700;font-size:20px;letter-spacing:.02em;color:#00f5ff;text-shadow:0 0 8px #ffffffd9,0 0 18px #ffffff99,0 0 36px #ffffff4d}
+.llfw .top{background:var(--bg)}
+html[data-theme=light] .llfw .top{--bg:#050607;--line:#1f2629;--ink:#f2f5f5;--cy:#19f0e0;--cy2:#0bb3a7;--oncy:#000;color:var(--ink)}
+.llfw h1 .neon{color:#00f5ff;text-shadow:0 0 10px #00f5ff99,0 0 24px #00f5ff4d}
+html[data-theme=light] .llfw h1 .neon{color:#06716b;text-shadow:0 0 12px #00f5ff99,0 0 26px #00f5ff4d}
 .llfw .tbtn{margin-left:auto;display:flex;gap:10px;flex-wrap:wrap}
 .llfw .tbtn a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:9px;font:600 15px Inter,sans-serif;text-decoration:none;border:1px solid var(--cy2)}
 .llfw .tbtn .b1{background:var(--cy);color:var(--oncy);border-color:var(--cy)}
@@ -145,7 +148,7 @@ html[data-theme=light] .llfw .theme .moon{display:none}
 
 <section class="band"><div class="wrap hero">
   <div>
-    <h1>Learn Linux in 5 Minutes Crash Course</h1>
+    <h1>Learn <span class="neon">Linux</span> in 5 Minutes Crash Course</h1>
     <p>This is the companion guide to the video. It has every command shown on screen, ready to copy, plus a cheat sheet and a short challenge so the lesson sticks.</p>
     <div class="chips" id="chips"></div>
     <a class="dl" href="cheatsheet/learn-linux-in-5-minutes-cheatsheet.pdf" data-pdf download>Download the free cheat sheet (PDF)</a>
