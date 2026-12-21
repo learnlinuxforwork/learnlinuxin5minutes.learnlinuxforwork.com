@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Learn Linux in 5 Minutes Cheat Sheet (phone)</title>
+<style>
+@page{size:Letter;margin:0}
+*{box-sizing:border-box}
+body{margin:0;font:8.4pt/1.28 "Inter","DejaVu Sans",Arial,sans-serif;color:#111;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:8.5in;height:10.9in;overflow:hidden;display:flex;flex-direction:column}
+header{background:#000;color:#fff;display:flex;align-items:center;gap:16px;padding:8px 28px}
+header img{width:80px;height:80px;flex:none}
+header h1{font:700 24pt/1.05 "Space Grotesk","DejaVu Sans",Arial,sans-serif;margin:0}
+header p{margin:4px 0 0;color:#9fecea;font-size:10pt}
+header .url{margin-left:auto;text-align:right;font-size:9.5pt;color:#ccc}
+header .url b{display:block;color:#19f0e0;font-size:11pt}
+main{flex:1;min-height:0;padding:12px 28px 4px;columns:3;column-gap:18px}
+section{break-inside:avoid;margin-bottom:7px}
+h2{font:700 11pt "Space Grotesk","DejaVu Sans",Arial,sans-serif;margin:0 0 5px;padding:3px 8px;background:#000;color:#19f0e0;border-radius:4px}
+table{width:100%;border-collapse:collapse}
+td{padding:2px 0;border-bottom:1px solid #e3e8e8;vertical-align:top}
+td:first-child{font-family:"JetBrains Mono","DejaVu Sans Mono",monospace;font-size:7.8pt;color:#006b64;font-weight:600;padding-right:6px;width:50%}
+.tree td:first-child{width:38%}
+.perm{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;text-align:center;margin:4px 0}
+.perm div{background:#e6fbf9;border:1px solid #19f0e0;border-radius:4px;padding:4px 2px;font-size:8.5pt}
+.perm b{display:block;font:700 13pt "JetBrains Mono","DejaVu Sans Mono",monospace;color:#000}
+.note{font-size:8.3pt;color:#444;margin:4px 0 0}
+pre{margin:4px 0 0;background:#0b0e10;color:#e8f4f4;border-radius:4px;padding:6px 8px;font:8.3pt/1.45 "JetBrains Mono","DejaVu Sans Mono",monospace;white-space:pre-wrap}
+pre span{color:#19f0e0}
+footer{flex:none;white-space:nowrap;background:#000;color:#ccc;padding:9px 28px;display:flex;justify-content:space-between;gap:12px;font-size:7.8pt}
+footer b{color:#19f0e0}footer a,header a{color:inherit;text-decoration:none}footer a u{color:#19f0e0}
+
+/* phone layout */
+@page{size:4.5in 10in;margin:0.3in 0}
+@page:first{margin-top:0}
+body{font:10.5pt/1.38 "Inter","DejaVu Sans",Arial,sans-serif}
+.page{width:auto;height:auto;display:block;overflow:visible}
+header{flex-wrap:wrap;padding:16px 18px;gap:12px}
+header img{width:64px;height:64px}
+header h1{font-size:21pt}
+header p{font-size:10pt}
+header .url{margin-left:0;text-align:left;flex-basis:100%;font-size:9.5pt}
+main{columns:1;padding:14px 18px 6px}
+section{margin-bottom:14px}
+h2{font-size:12.5pt;padding:5px 10px}
+td{padding:4px 0}
+td:first-child{font-size:9.5pt;width:48%}
+.perm b{font-size:15pt}
+.perm div{font-size:9.5pt}
+pre{font-size:9.5pt}
+footer{display:block;white-space:normal;padding:14px 18px;font-size:10pt;line-height:1.6;break-inside:avoid;page-break-inside:avoid}
+main{padding-bottom:0}
+footer a{display:block}
+</style>
+</head>
+<body><div class="page">
+<header>
+  <img src="logo-mark.png" alt="Learn Linux For Work logo">
+  <div><h1>Learn Linux in 5 Minutes</h1><p>Cheat sheet · the commands you'll actually use at work</p><p style="color:#bbb;font-size:8.6pt">Tab completes · ↑ repeats · Ctrl+C stops · Ctrl+R searches history</p></div>
+  <div class="url"><a href="https://learnlinuxforwork.com"><b>learnlinuxforwork.com</b></a>Learn Linux For Work</div>
+</header>
+<main>
+<section><h2>Navigate</h2><table>
+<tr><td>pwd</td><td>Print current folder</td></tr>
+<tr><td>ls -la</td><td>List all files, with details</td></tr>
+<tr><td>cd /etc</td><td>Go to a folder</td></tr>
+<tr><td>cd ~ / cd -</td><td>Go home / go back</td></tr>
+<tr><td>tree -L 2</td><td>Show folders as a tree</td></tr>
+<tr><td>man ls</td><td>Manual for any command</td></tr>
+</table></section>
+
+<section class="tree"><h2>File system map</h2><table>
+<tr><td>/</td><td>Root: everything starts here</td></tr>
+<tr><td>/home/you</td><td>Your files and dot-configs</td></tr>
+<tr><td>/etc</td><td>System configuration</td></tr>
+<tr><td>/var/log</td><td>Logs: check here first</td></tr>
+<tr><td>/usr/bin</td><td>Installed programs</td></tr>
+<tr><td>/opt</td><td>Self-contained add-on apps</td></tr>
+<tr><td>/tmp</td><td>Temporary, cleared on reboot</td></tr>
+</table></section>
+
+<section><h2>Files and folders</h2><table>
+<tr><td>mkdir -p a/b</td><td>Make folders</td></tr>
+<tr><td>touch f.txt</td><td>Create empty file</td></tr>
+<tr><td>cp -r src dst</td><td>Copy</td></tr>
+<tr><td>mv old new</td><td>Move or rename</td></tr>
+<tr><td>rm -r dir</td><td>Delete (no recycle bin)</td></tr>
+<tr><td>find ~ -name "*.sh"</td><td>Find files</td></tr>
+</table></section>
+
+<section><h2>Read and search</h2><table>
+<tr><td>cat f.txt</td><td>Print a file</td></tr>
+<tr><td>less big.log</td><td>Scroll; /word searches, q quits</td></tr>
+<tr><td>head -n 20 f</td><td>First 20 lines</td></tr>
+<tr><td>tail -f app.log</td><td>Follow a log live</td></tr>
+<tr><td>grep -ri err /etc</td><td>Search text, recursive</td></tr>
+</table></section>
+
+<section><h2>Permissions</h2>
+<div class="perm"><div><b>r = 4</b>read</div><div><b>w = 2</b>write</div><div><b>x = 1</b>execute</div></div>
+<table>
+<tr><td>ls -l</td><td>-rwxr----- = owner · group · others</td></tr>
+<tr><td>chmod 740 f</td><td>Owner rwx, group r, others none</td></tr>
+<tr><td>chmod 644 f</td><td>Typical file</td></tr>
+<tr><td>chmod 755 d</td><td>Typical folder or script</td></tr>
+<tr><td>chmod g-w f</td><td>Remove group write</td></tr>
+<tr><td>chown u:g f</td><td>Change owner and group</td></tr>
+</table></section>
+
+<section><h2>Users and sudo</h2><table>
+<tr><td>whoami / id</td><td>Who am I, which groups</td></tr>
+<tr><td>sudo cmd</td><td>Run one command as root</td></tr>
+<tr><td>sudo adduser alex</td><td>Add a user</td></tr>
+<tr><td>sudo usermod -aG g alex</td><td>Add user to group</td></tr>
+<tr><td>su - alex</td><td>Switch user</td></tr>
+</table></section>
+
+<section><h2>Install software</h2><table>
+<tr><td>sudo apt update</td><td>Refresh package list first</td></tr>
+<tr><td>sudo apt install x</td><td>Install (Debian, Ubuntu)</td></tr>
+<tr><td>sudo apt upgrade</td><td>Update everything</td></tr>
+<tr><td>sudo dnf install x</td><td>Install (RHEL, Fedora, Rocky)</td></tr>
+<tr><td>snap install x</td><td>Self-contained snap package</td></tr>
+</table></section>
+
+<section><h2>Pipes and redirects</h2><table>
+<tr><td>a | b</td><td>Send a's output into b</td></tr>
+<tr><td>cmd &gt; f</td><td>Write output to file (replace)</td></tr>
+<tr><td>cmd &gt;&gt; f</td><td>Append to file</td></tr>
+<tr><td>cmd 2&gt; err.log</td><td>Save errors only</td></tr>
+<tr><td>history | grep ssh</td><td>Filter command history</td></tr>
+</table></section>
+
+<section><h2>Processes and services</h2><table>
+<tr><td>ps aux | grep x</td><td>Find a process</td></tr>
+<tr><td>top / htop</td><td>Live CPU and memory</td></tr>
+<tr><td>kill PID</td><td>Stop a process</td></tr>
+<tr><td>systemctl status x</td><td>Is a service running?</td></tr>
+<tr><td>sudo systemctl restart x</td><td>Restart a service</td></tr>
+<tr><td>journalctl -u x -f</td><td>Follow a service's logs</td></tr>
+<tr><td>df -h / du -sh d</td><td>Disk free / folder size</td></tr>
+</table></section>
+
+<section><h2>Networking and SSH</h2><table>
+<tr><td>ip a</td><td>Your IP addresses</td></tr>
+<tr><td>ping -c 3 host</td><td>Can I reach it?</td></tr>
+<tr><td>dig host +short</td><td>DNS lookup</td></tr>
+<tr><td>ss -tulpn</td><td>Listening ports</td></tr>
+<tr><td>ssh-keygen -t ed25519</td><td>Make a key pair</td></tr>
+<tr><td>ssh-copy-id u@host</td><td>Install your public key</td></tr>
+<tr><td>ssh u@host</td><td>Remote terminal (port 22)</td></tr>
+<tr><td>scp f u@host:~</td><td>Copy a file to a server</td></tr>
+</table></section>
+
+<section><h2>Variables and scripts</h2><table>
+<tr><td>echo $PATH</td><td>Where commands are found</td></tr>
+<tr><td>export K=v</td><td>Set for this session</td></tr>
+<tr><td>~/.bashrc</td><td>Put exports here to keep them</td></tr>
+<tr><td>chmod +x s.sh</td><td>Make script runnable</td></tr>
+</table>
+<pre><span>#!/bin/bash</span>
+name=${1:-friend}
+echo "Hello, $name"
+for f in *.log; do gzip "$f"; done</pre></section>
+
+<section><h2>Five safe habits</h2><table>
+<tr><td>keys</td><td>SSH keys, no root or password login</td></tr>
+<tr><td>sudo</td><td>Least privilege; no services as root</td></tr>
+<tr><td>patch</td><td>Update regularly</td></tr>
+<tr><td>firewall</td><td>Open only the ports you need</td></tr>
+<tr><td>backup</td><td>rsync or snapshots; test restores</td></tr>
+</table></section>
+</main>
+<footer>
+  <a href="https://learnlinuxforwork.com/portal/playgrounds"><b>Practice these commands:</b> <u>learnlinuxforwork.com/portal/playgrounds</u></a>
+  <a href="https://learnlinuxforwork.com/courses"><b>Courses:</b> <u>learnlinuxforwork.com/courses</u></a>
+</footer>
+</div></body>
+</html>

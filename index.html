@@ -128,14 +128,14 @@ body{margin:0;background:#050607}
 <body>
 <div class="llfw">
 
-<header class="top"><img src="logo.png" alt="Learn Linux For Work logo"><b>Learn Linux For Work</b><nav class="tbtn"><a class="b1" href="cheatsheet/learn-linux-in-5-minutes-cheatsheet.pdf" download>Cheat Sheet</a><a class="b2" href="https://learnlinuxforwork.com/courses">Courses</a></nav></header>
+<header class="top"><img src="logo.png" alt="Learn Linux For Work logo"><b>Learn Linux For Work</b><nav class="tbtn"><a class="b1" href="cheatsheet/learn-linux-in-5-minutes-cheatsheet.pdf" data-pdf download>Cheat Sheet</a><a class="b2" href="https://learnlinuxforwork.com/courses">Courses</a></nav></header>
 
 <section class="band"><div class="wrap hero">
   <div>
     <h1>Learn Linux in 5 Minutes Crash Course</h1>
     <p>This is the companion guide to the video. It has every command shown on screen, ready to copy, plus a cheat sheet and a short challenge so the lesson sticks.</p>
     <div class="chips" id="chips"></div>
-    <a class="dl" href="cheatsheet/learn-linux-in-5-minutes-cheatsheet.pdf" download>Download the free cheat sheet (PDF)</a>
+    <a class="dl" href="cheatsheet/learn-linux-in-5-minutes-cheatsheet.pdf" data-pdf download>Download the free cheat sheet (PDF)</a>
     <p style="margin:12px 0 0;font-size:15px">Practise as you watch in the <a href="https://learnlinuxforwork.com/portal/playgrounds">Linux Playgrounds</a>.</p>
   </div>
   <div class="video">
@@ -160,7 +160,7 @@ body{margin:0;background:#050607}
 
 <section class="band alt" id="cheatsheet"><div class="wrap">
   <h2>Cheat sheet</h2>
-  <p class="lede">Twenty commands that cover most day-one tasks. Want it on paper? <a href="cheatsheet/learn-linux-in-5-minutes-cheatsheet.pdf" download>Download the one-page PDF</a>.</p>
+  <p class="lede">Twenty commands that cover most day-one tasks. Want it on paper? <a href="cheatsheet/learn-linux-in-5-minutes-cheatsheet.pdf" data-pdf download>Download the one-page PDF</a>.</p>
   <div class="scroll"><table><thead><tr><th>Command</th><th>What it does</th><th>Example</th></tr></thead><tbody id="cs"></tbody></table></div>
 </div></section>
 
@@ -168,7 +168,8 @@ body{margin:0;background:#050607}
   <div>
     <h2>Free printable cheat sheet</h2>
     <p class="lede">Every command from the video on one branded page: navigation, files, permissions, packages, pipes, services, networking, SSH and scripting. Pin it next to your screen, then practise in the <a href="https://learnlinuxforwork.com/portal/playgrounds">Linux Playgrounds</a>.</p>
-    <a class="dl" href="cheatsheet/learn-linux-in-5-minutes-cheatsheet.pdf" download>Download the PDF</a>
+    <a class="dl" href="cheatsheet/learn-linux-in-5-minutes-cheatsheet.pdf" data-pdf download>Download the PDF</a>
+    <p style="margin:12px 0 0;font-size:15px">Choose a version: <a href="cheatsheet/learn-linux-in-5-minutes-cheatsheet-mobile.pdf" download>Phone (one column, 4 pages)</a> · <a href="cheatsheet/learn-linux-in-5-minutes-cheatsheet.pdf" download>Print (US Letter, 1 page)</a></p>
   </div>
   <a href="cheatsheet/learn-linux-in-5-minutes-cheatsheet.pdf"><img src="cheatsheet/cheatsheet-preview.png" alt="Preview of the Learn Linux in 5 Minutes cheat sheet" loading="lazy"></a>
 </div></section>
@@ -244,6 +245,7 @@ document.getElementById("L").innerHTML=`<h2>The lessons</h2><p class="lede">Each
 document.getElementById("chips").innerHTML=L.map(l=>`<a href="#${l.id}"><b>${l.t}</b>${esc(l.h)}</a>`).join("");
 const C=[["pwd","Show the current folder","pwd"],["ls -la","List files, including hidden ones","ls -la /etc"],["cd","Change folder","cd /var/log"],["mkdir -p","Make folders","mkdir -p app/logs"],["cp -r","Copy files or folders","cp -r app app.bak"],["mv","Move or rename","mv a.txt b.txt"],["rm -r","Delete (careful)","rm -r old/"],["cat / less","Read a file","less big.log"],["head / tail -f","Start of a file, or follow it live","tail -f app.log"],["grep -ri","Search text","grep -ri timeout /etc"],["find","Find files","find ~ -name \"*.sh\""],["sudo","Run as administrator","sudo apt update"],["apt / dnf","Install software","sudo apt install nginx"],["chmod","Change permissions","chmod 644 index.html"],["chown","Change owner","sudo chown www-data site/"],["ps / top","See running processes","ps aux | grep nginx"],["systemctl","Manage services","sudo systemctl restart nginx"],["df -h / du -sh","Disk space","du -sh /var/log"],["ip a / ss -tulpn","Network addresses and ports","ss -tulpn"],["ssh / scp","Remote login and copy","scp app.tar alex@host:~"]];
 document.getElementById("cs").innerHTML=C.map(r=>`<tr><td><code>${esc(r[0])}</code></td><td>${esc(r[1])}</td><td><code>${esc(r[2])}</code></td></tr>`).join("");
+document.addEventListener("click",e=>{const a=e.target.closest("a[data-pdf]");if(a)a.href=matchMedia("(max-width:700px)").matches?"cheatsheet/learn-linux-in-5-minutes-cheatsheet-mobile.pdf":"cheatsheet/learn-linux-in-5-minutes-cheatsheet.pdf";},true);
 document.addEventListener("click",async e=>{const b=e.target.closest("button[data-copy]");if(!b)return;const t=document.getElementById(b.dataset.copy).textContent;const o=b.textContent;try{await navigator.clipboard.writeText(t);b.textContent="Copied"}catch(_){b.textContent="Select and copy"}setTimeout(()=>b.textContent=o,1500)});
 }
 </script>

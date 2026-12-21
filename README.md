@@ -6,7 +6,7 @@
 
 [![Learn Linux in 5 Minutes cheat sheet](cheatsheet/cheatsheet-preview.png)](https://github.com/learnlinuxforwork/learnlinuxin5minutes.learnlinuxforwork.com/raw/main/cheatsheet/learn-linux-in-5-minutes-cheatsheet.pdf)
 
-**[Download the PDF](https://github.com/learnlinuxforwork/learnlinuxin5minutes.learnlinuxforwork.com/raw/main/cheatsheet/learn-linux-in-5-minutes-cheatsheet.pdf)** · [Latest release](https://github.com/learnlinuxforwork/learnlinuxin5minutes.learnlinuxforwork.com/releases/latest) · [View in GitHub](cheatsheet/learn-linux-in-5-minutes-cheatsheet.pdf)
+**[Download for print (US Letter, 1 page)](https://github.com/learnlinuxforwork/learnlinuxin5minutes.learnlinuxforwork.com/raw/main/cheatsheet/learn-linux-in-5-minutes-cheatsheet.pdf)** · **[Download for phones (one column, 4 pages)](https://github.com/learnlinuxforwork/learnlinuxin5minutes.learnlinuxforwork.com/raw/main/cheatsheet/learn-linux-in-5-minutes-cheatsheet-mobile.pdf)** · [Latest release](https://github.com/learnlinuxforwork/learnlinuxin5minutes.learnlinuxforwork.com/releases/latest) · [View in GitHub](cheatsheet/learn-linux-in-5-minutes-cheatsheet.pdf)
 
 One printable page (US Letter) with every command from the video. Practise them in the [Linux Playgrounds](https://learnlinuxforwork.com/portal/playgrounds).
 
@@ -32,7 +32,9 @@ All courses: https://learnlinuxforwork.com/courses
 index.html                 companion guide (GitHub Pages site)
 logo.png                   Learn Linux For Work logo
 cheatsheet/cheatsheet.html cheat sheet source
-cheatsheet/*.pdf           printable cheat sheet (US Letter, 1 page)
+cheatsheet/cheatsheet-mobile.html  phone version source (one column)
+cheatsheet/*-cheatsheet.pdf        printable cheat sheet (US Letter, 1 page)
+cheatsheet/*-mobile.pdf            phone cheat sheet (one column, 4 pages)
 cheatsheet/*-preview.png   preview image used on the page and README
 cheatsheet/logo-mark.png   cropped logo used in the PDF header
 CNAME                      custom domain for GitHub Pages
@@ -48,6 +50,8 @@ google-chrome --headless=new --no-pdf-header-footer \
   "file://$PWD/cheatsheet/cheatsheet.html"
 pdftoppm -png -r 110 -singlefile cheatsheet/learn-linux-in-5-minutes-cheatsheet.pdf cheatsheet/cheatsheet-preview
 ```
+
+The phone version is built the same way from `cheatsheet/cheatsheet-mobile.html` into `cheatsheet/learn-linux-in-5-minutes-cheatsheet-mobile.pdf`.
 
 ## 📜 License and terms
 
