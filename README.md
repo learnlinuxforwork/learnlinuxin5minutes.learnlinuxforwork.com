@@ -49,4 +49,13 @@ google-chrome --headless=new --no-pdf-header-footer \
 pdftoppm -png -r 110 -singlefile cheatsheet/learn-linux-in-5-minutes-cheatsheet.pdf cheatsheet/cheatsheet-preview
 ```
 
+## 📜 License and terms
+
+> [!NOTE]
+> **This repository is public.** Download it, or [fork it](https://github.com/learnlinuxforwork/learnlinuxin5minutes.learnlinuxforwork.com/fork) to make your own copy on GitHub.
+>
+> - **License:** [GNU AGPL v3.0 or later](LICENSE). See also [learnlinuxforwork.com/license](https://learnlinuxforwork.com/license).
+> - **Terms and conditions:** by using this project you agree to the [Learn Linux for Work terms](https://learnlinuxforwork.com/terms).
+> - **Support:** [Support Learn Linux for Work](https://pay.sheastech.io/b/aEU039dindBv6UU14l). An open source project of Shea's Tech, LLC.
+
 © 2026 Learn Linux For Work
