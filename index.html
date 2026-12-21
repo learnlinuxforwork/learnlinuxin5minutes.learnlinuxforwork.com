@@ -107,8 +107,15 @@ html[data-theme=light] .llfw h1 .neon{color:#06716b;text-shadow:0 0 12px #00f5ff
 .llfw .alt{background:var(--alt)}
 .llfw ol.tasks{padding-left:22px;margin:0 0 18px}
 .llfw ol.tasks li{margin-bottom:8px}
-.llfw details{background:var(--panel);border-radius:12px;padding:4px 18px}
-.llfw summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600;color:var(--cy)}
+.llfw details{border-radius:12px}
+.llfw details[open]{background:var(--panel);padding:16px 18px 6px}
+.llfw summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border-radius:10px;background:var(--cy);color:var(--oncy);font-weight:600}
+.llfw summary::-webkit-details-marker{display:none}
+.llfw summary::before{content:"\25B8";transition:transform .15s}
+.llfw details[open] summary::before{transform:rotate(90deg)}
+.llfw summary:hover{background:var(--ink);color:var(--bg)}
+.llfw details[open] summary{margin-bottom:12px}
+@media(prefers-reduced-motion:reduce){.llfw summary::before{transition:none}}
 .llfw .path{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
 .llfw .course{background:var(--panel);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:10px;border:1px solid var(--line)}
 .llfw .course.main{border-color:var(--cy);background:var(--mainbg)}
@@ -221,7 +228,7 @@ html[data-theme=light] .llfw .theme .moon{display:none}
     <li>Run it and save its output to <code>log.txt</code>. Run it again and add to the file instead of replacing it.</li>
     <li>Show only the lines of your shell history that contain <code>chmod</code>.</li>
   </ol>
-  <details><summary>Show the answers</summary>
+  <details id="answers"><summary>Show the answers</summary>
     <div class="code"><div class="h"><span>Answers</span><button type="button" data-copy="ans">Copy</button></div><pre id="ans"><code>mkdir ~/practice && cd ~/practice
 printf '#!/bin/bash\ndate\n' > backup.sh
 chmod 700 backup.sh
@@ -287,6 +294,7 @@ document.getElementById("cs").innerHTML=C.map(r=>`<tr><td><code>${esc(r[0])}</co
 document.addEventListener("click",e=>{const a=e.target.closest("a[data-pdf]");if(a)a.href=matchMedia("(max-width:700px)").matches?"cheatsheet/learn-linux-in-5-minutes-cheatsheet-mobile.pdf":"cheatsheet/learn-linux-in-5-minutes-cheatsheet.pdf";},true);
 (()=>{const b=document.querySelector(".theme"),h=document.documentElement;const set=t=>{h.dataset.theme=t;const n=t==="dark"?"light":"dark";b.setAttribute("aria-label","Switch to "+n+" mode");b.title="Switch to "+n+" mode";};set(h.dataset.theme||"dark");b.addEventListener("click",()=>{const t=h.dataset.theme==="dark"?"light":"dark";set(t);try{localStorage.setItem("llfw-theme",t)}catch(e){}});})();
 document.querySelector(".totop").addEventListener("click",()=>{window.scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});document.querySelector(".top a,.top button").focus({preventScroll:true});});
+(()=>{const d=document.getElementById("answers");if(d)d.addEventListener("toggle",()=>{d.querySelector("summary").textContent=d.open?"Hide the answers":"Show the answers";});})();
 document.addEventListener("click",async e=>{const b=e.target.closest("button[data-copy]");if(!b)return;const t=document.getElementById(b.dataset.copy).textContent;const o=b.textContent;try{await navigator.clipboard.writeText(t);b.textContent="Copied"}catch(_){b.textContent="Select and copy"}setTimeout(()=>b.textContent=o,1500)});
 }
 </script>
