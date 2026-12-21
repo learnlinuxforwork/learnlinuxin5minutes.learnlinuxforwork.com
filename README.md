@@ -2,9 +2,16 @@
 
 **Live site:** https://learnlinuxin5minutes.learnlinuxforwork.com
 
+## ⬇️ Download the free cheat sheet
+
+[![Learn Linux in 5 Minutes cheat sheet](cheatsheet/cheatsheet-preview.png)](https://github.com/learnlinuxforwork/learnlinuxin5minutes.learnlinuxforwork.com/raw/main/cheatsheet/learn-linux-in-5-minutes-cheatsheet.pdf)
+
+**[Download the PDF](https://github.com/learnlinuxforwork/learnlinuxin5minutes.learnlinuxforwork.com/raw/main/cheatsheet/learn-linux-in-5-minutes-cheatsheet.pdf)** · [Latest release](https://github.com/learnlinuxforwork/learnlinuxin5minutes.learnlinuxforwork.com/releases/latest) · [View in GitHub](cheatsheet/learn-linux-in-5-minutes-cheatsheet.pdf)
+
+One printable page (US Letter) with every command from the video. Practise them in the [Linux Playgrounds](https://learnlinuxforwork.com/portal/playgrounds).
+
 The public companion guide for the *Learn Linux in 5 Minutes Crash Course* video from [Learn Linux For Work](https://learnlinuxforwork.com), part of the **Linux Desktop for Work** series. It includes a free one-page cheat sheet you can download.
 
-- 📄 [Download the cheat sheet (PDF)](cheatsheet/learn-linux-in-5-minutes-cheatsheet.pdf)
 - 📚 Nine lessons that follow the video chapters, with copyable commands
 - 🧪 A cheat sheet table and a five-minute practice challenge
 
@@ -26,7 +33,8 @@ index.html                 companion guide (GitHub Pages site)
 logo.png                   Learn Linux For Work logo
 cheatsheet/cheatsheet.html cheat sheet source
 cheatsheet/*.pdf           printable cheat sheet (US Letter, 1 page)
-cheatsheet/*-preview.png   preview image used on the page
+cheatsheet/*-preview.png   preview image used on the page and README
+cheatsheet/logo-mark.png   cropped logo used in the PDF header
 CNAME                      custom domain for GitHub Pages
 ```
 
