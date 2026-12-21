@@ -31,7 +31,12 @@ body{margin:0;background:#050607}
 .llfw .top{display:flex;align-items:center;gap:12px;padding:14px max(5vw,16px);border-bottom:1px solid var(--line)}
 .llfw .top img{width:40px;height:40px}
 .llfw .top b{font-family:"Space Grotesk";font-size:18px}
-.llfw .top a.cta{margin-left:auto;font-size:15px;text-decoration:none}.llfw .top a.cta2{margin-left:16px;font-size:15px;text-decoration:none}
+.llfw .tbtn{margin-left:auto;display:flex;gap:10px;flex-wrap:wrap}
+.llfw .tbtn a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:9px;font:600 15px Inter,sans-serif;text-decoration:none;border:1px solid var(--cy2)}
+.llfw .tbtn .b1{background:var(--cy);color:#000;border-color:var(--cy)}
+.llfw .tbtn .b2{color:var(--cy)}
+.llfw .tbtn a:hover{background:#fff;color:#000;border-color:#fff}
+@media(max-width:480px){.llfw .top b{display:none}}
 .llfw .dl{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:10px;background:var(--cy);color:#000;font-weight:600;text-decoration:none;margin-top:20px}
 .llfw .csg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);align-items:center}
 .llfw .csg img{width:100%;border-radius:10px}
@@ -102,7 +107,7 @@ body{margin:0;background:#050607}
 <body>
 <div class="llfw">
 
-<header class="top"><img src="logo.png" alt="Learn Linux For Work logo"><b>Learn Linux For Work</b><a class="cta" href="cheatsheet/learn-linux-in-5-minutes-cheatsheet.pdf" download>Cheat sheet</a><a class="cta2" href="https://learnlinuxforwork.com/courses">Courses</a></header>
+<header class="top"><img src="logo.png" alt="Learn Linux For Work logo"><b>Learn Linux For Work</b><nav class="tbtn"><a class="b1" href="cheatsheet/learn-linux-in-5-minutes-cheatsheet.pdf" download>Cheat Sheet</a><a class="b2" href="https://learnlinuxforwork.com/courses">Courses</a></nav></header>
 
 <section class="band"><div class="wrap hero">
   <div>
@@ -125,7 +130,6 @@ body{margin:0;background:#050607}
   <div class="setup">
     <div class="card" style="border:1px solid var(--cy)"><h3>Linux Playgrounds</h3><p>The quickest start: open a ready-to-use Linux terminal in your browser in the <a href="https://learnlinuxforwork.com/portal/playgrounds">Learn Linux For Work Playgrounds</a>. Nothing to install.</p></div>
     <div class="card"><h3>Virtual machine</h3><p>Install VirtualBox, then create an Ubuntu VM. It's safe to break, and you can snapshot it before you experiment.</p></div>
-    <div class="card"><h3>Windows with WSL</h3><p>On Windows 10 or 11, run <code>wsl --install</code> in an admin PowerShell, restart, and open Ubuntu from the Start menu.</p></div>
     <div class="card"><h3>Cloud server</h3><p>A small Ubuntu server from any cloud provider gives you the real thing, including SSH. Shut it down when you're done.</p></div>
     <div class="card"><h3>Linux desktop</h3><p>Already running Linux? Open the Terminal app. Want to make Linux your daily work machine? See <a href="https://learnlinuxforwork.com/courses/linux-desktop-for-work">Linux Desktop for Work</a>.</p></div>
   </div>
