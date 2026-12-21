@@ -2,6 +2,8 @@
 
 **Live site:** https://learnlinuxin5minutes.learnlinuxforwork.com
 
+**Watch the video:** [Learn Linux in 5 Minutes (What You Will Actually Use at Work)](https://youtu.be/-sffgRV-njQ)
+
 ## ⬇️ Download the free cheat sheet
 
 [![Learn Linux in 5 Minutes cheat sheet](cheatsheet/cheatsheet-preview.png)](https://github.com/learnlinuxforwork/learnlinuxin5minutes.learnlinuxforwork.com/raw/main/cheatsheet/learn-linux-in-5-minutes-cheatsheet.pdf)
