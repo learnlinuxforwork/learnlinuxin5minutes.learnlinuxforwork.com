@@ -25,7 +25,7 @@ body{margin:0;background:#050607}
 .llfw code{overflow-wrap:anywhere;background:#0b2a28;color:var(--cy);padding:1px 6px;border-radius:5px;font-size:.9em}
 .llfw pre code{background:none;color:var(--ink);padding:0;font-size:inherit}
 .llfw pre,.llfw .scroll{overflow-x:auto}
-.llfw .band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px)}
+.llfw .band{padding-block:clamp(20px,3vw,40px);padding-inline:max(5vw,16px)}
 .llfw .wrap{max-width:1240px;margin:auto}
 .llfw .read{max-width:760px}
 .llfw .top{display:flex;align-items:center;gap:12px;padding:14px max(5vw,16px);border-bottom:1px solid var(--line)}
@@ -41,7 +41,7 @@ body{margin:0;background:#050607}
 .llfw .csg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);align-items:center}
 .llfw .csg img{width:100%;border-radius:10px}
 @media(max-width:760px){.llfw .csg{grid-template-columns:minmax(0,1fr)}}
-.llfw .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+.llfw .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,3vw,40px);align-items:center}
 .llfw .hero h1{font-size:clamp(36px,5.4vw,52px)}
 .llfw .hero p{color:var(--mute);font-size:18px;max-width:54ch}
 .llfw .video{aspect-ratio:16/9;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:radial-gradient(120% 90% at 20% 20%,#0d3b38,#050607 60%);display:grid;place-items:center;position:relative}
@@ -57,7 +57,7 @@ body{margin:0;background:#050607}
 .llfw .chips b{color:var(--cy);font-family:"JetBrains Mono";font-weight:400;margin-right:6px}
 @media(max-width:860px){.llfw .hero{grid-template-columns:minmax(0,1fr)}}
 .llfw h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:10px}
-.llfw .lede{color:var(--mute);margin:0 0 24px;max-width:68ch}
+.llfw .lede{color:var(--mute);margin:0 0 18px;max-width:68ch}
 .llfw .setup{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
 @media(max-width:1100px){.llfw .setup{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.llfw .setup{grid-template-columns:minmax(0,1fr)}}
@@ -67,7 +67,7 @@ body{margin:0;background:#050607}
 .llfw .card p.prov{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
 .llfw .prov a{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border:1px solid var(--line);border-radius:999px;font-size:14px;text-decoration:none}
 .llfw .prov a:hover{border-color:var(--cy)}
-.llfw .lesson{display:grid;grid-template-columns:120px minmax(0,1fr);gap:clamp(16px,3vw,40px);padding-block:36px;border-top:1px solid var(--line)}
+.llfw .lesson{display:grid;grid-template-columns:120px minmax(0,1fr);gap:clamp(16px,3vw,40px);padding-block:22px;border-top:1px solid var(--line)}
 .llfw .lesson .t{font-family:"JetBrains Mono";color:var(--cy);font-size:15px}
 .llfw .lesson h3{font-size:clamp(24px,2.8vw,32px);margin-bottom:12px}
 .llfw .lesson p{margin:0 0 12px;max-width:68ch}
@@ -111,7 +111,18 @@ body{margin:0;background:#050607}
 .llfw .flinks a{color:var(--ink);text-decoration:none;min-height:32px;display:inline-flex;align-items:center}
 .llfw .flinks a:hover{color:var(--cy)}
 .llfw .copy{font-size:14px}
-@media(max-width:600px){.llfw table{font-size:13px}.llfw td:first-child{white-space:normal}}
+@media(max-width:600px){
+.llfw table{font-size:14px}
+.llfw td:first-child{white-space:normal}
+.llfw .code pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}
+.llfw #cheatsheet thead{display:none}
+.llfw #cs tr{display:grid;grid-template-columns:minmax(0,auto) minmax(0,1fr);gap:4px 12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.llfw #cs td{border:0;padding:0}
+.llfw #cs td:last-child{grid-column:1/-1}
+.llfw #cs td:last-child::before{content:"e.g. ";color:var(--mute);font-size:13px}
+.llfw .chips a{min-height:36px;display:inline-flex;align-items:center}
+.llfw .lesson{padding-block:18px}
+}
 </style>
 </head>
 <body>
