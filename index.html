@@ -58,10 +58,15 @@ body{margin:0;background:#050607}
 @media(max-width:860px){.llfw .hero{grid-template-columns:minmax(0,1fr)}}
 .llfw h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:10px}
 .llfw .lede{color:var(--mute);margin:0 0 24px;max-width:68ch}
-.llfw .setup{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px}
+.llfw .setup{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+@media(max-width:1100px){.llfw .setup{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.llfw .setup{grid-template-columns:minmax(0,1fr)}}
 .llfw .card{background:var(--panel);border-radius:12px;padding:20px}
 .llfw .card h3{font-size:19px;margin-bottom:6px}
 .llfw .card p{margin:0;color:var(--mute);font-size:15px}
+.llfw .card p.prov{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.llfw .prov a{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border:1px solid var(--line);border-radius:999px;font-size:14px;text-decoration:none}
+.llfw .prov a:hover{border-color:var(--cy)}
 .llfw .lesson{display:grid;grid-template-columns:120px minmax(0,1fr);gap:clamp(16px,3vw,40px);padding-block:36px;border-top:1px solid var(--line)}
 .llfw .lesson .t{font-family:"JetBrains Mono";color:var(--cy);font-size:15px}
 .llfw .lesson h3{font-size:clamp(24px,2.8vw,32px);margin-bottom:12px}
@@ -130,7 +135,7 @@ body{margin:0;background:#050607}
   <div class="setup">
     <div class="card" style="border:1px solid var(--cy)"><h3>Linux Playgrounds</h3><p>The quickest start: open a ready-to-use Linux terminal in your browser in the <a href="https://learnlinuxforwork.com/portal/playgrounds">Learn Linux For Work Playgrounds</a>. Nothing to install.</p></div>
     <div class="card"><h3>Virtual machine</h3><p>Install VirtualBox, then create an Ubuntu VM. It's safe to break, and you can snapshot it before you experiment.</p></div>
-    <div class="card"><h3>Cloud server</h3><p>A small Ubuntu server from any cloud provider gives you the real thing, including SSH. Shut it down when you're done.</p></div>
+    <div class="card"><h3>Cloud server</h3><p>A small Ubuntu server gives you the real thing, including SSH. Shut it down when you're done.</p><p class="prov"><a href="https://cloud.google.com/free">GCP</a><a href="https://aws.amazon.com/free/">AWS</a><a href="https://www.digitalocean.com/products/droplets">DigitalOcean</a><a href="https://www.vultr.com/products/cloud-compute/">Vultr</a><a href="https://engineer.kodekloud.com/">KodeKloud Engineer</a></p></div>
     <div class="card"><h3>Linux desktop</h3><p>Already running Linux? Open the Terminal app. Want to make Linux your daily work machine? See <a href="https://learnlinuxforwork.com/courses/linux-desktop-for-work">Linux Desktop for Work</a>.</p></div>
   </div>
 </div></section>
