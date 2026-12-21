@@ -49,6 +49,14 @@ html[data-theme=light] .llfw h1 .neon{color:#06716b;text-shadow:0 0 12px #00f5ff
 .llfw .dl:hover{background:var(--ink);color:var(--bg)}
 .llfw .csg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);align-items:center}
 .llfw .csg img{width:100%;border-radius:10px}
+.llfw .bookg{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.llfw .cover{display:block}
+.llfw .cover img{display:block;width:100%;height:auto;border-radius:6px;box-shadow:0 0 0 1px var(--line),0 18px 40px -12px #00f5ff59}
+.llfw .eyebrow{margin:0 0 6px;font-family:"JetBrains Mono",monospace;font-size:14px;color:var(--cy);letter-spacing:.04em;text-transform:uppercase}
+.llfw .lede b{color:var(--ink)}
+.llfw .dl2{background:transparent;color:var(--cy);border:1px solid var(--cy2)}
+.llfw #download{border-top:1px solid var(--line)}
+@media(max-width:700px){.llfw .bookg{grid-template-columns:minmax(0,1fr)}.llfw .cover{max-width:220px;margin:0 auto}}
 @media(max-width:760px){.llfw .csg{grid-template-columns:minmax(0,1fr)}}
 .llfw .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,3vw,40px);align-items:center}
 .llfw .hero h1{font-size:clamp(36px,5.4vw,52px)}
@@ -178,6 +186,17 @@ html[data-theme=light] .llfw .theme .moon{display:none}
   <h2>Cheat sheet</h2>
   <p class="lede">Twenty commands that cover most day-one tasks. Want it on paper? <a href="cheatsheet/learn-linux-in-5-minutes-cheatsheet.pdf" data-pdf download>Download the one-page PDF</a>.</p>
   <div class="scroll"><table><thead><tr><th>Command</th><th>What it does</th><th>Example</th></tr></thead><tbody id="cs"></tbody></table></div>
+</div></section>
+
+<section class="band" id="book"><div class="wrap bookg">
+  <a class="cover" href="https://www.amazon.com/Command-Terminal-Ultimate-Commands-Reference/dp/B0HGXRSZJ3/ref=tmm_pap_swatch_0"><img src="book/command-the-terminal-cover.jpg" width="566" height="760" alt="Cover of Command the Terminal by Shea Bennett" loading="lazy"></a>
+  <div>
+    <p class="eyebrow">The book · by Shea Bennett</p>
+    <h2>Command the Terminal</h2>
+    <p class="lede">The last Linux book you'll ever need: <b>500+ hands-on Linux commands</b> for Rocky Linux and Ubuntu, in one reference you can keep beside your keyboard. Learn in one month what takes others years to master.</p>
+    <p class="lede">Built as a study companion for <b>RHCSA</b>, <b>LFCS</b> and <b>CompTIA Linux+</b>, and for everyday work once you've passed.</p>
+    <div class="dls"><a class="dl" href="https://www.amazon.com/Command-Terminal-Ultimate-Commands-Reference/dp/B0HGXRSZJ3/ref=tmm_pap_swatch_0">Buy the Paperback</a><a class="dl dl2" href="https://www.amazon.com/Command-Terminal-Ultimate-Commands-Reference-ebook/dp/B0HGSJJY6Q/ref=tmm_kin_swatch_0">Buy on Kindle</a></div>
+  </div>
 </div></section>
 
 <section class="band" id="download"><div class="wrap csg">
