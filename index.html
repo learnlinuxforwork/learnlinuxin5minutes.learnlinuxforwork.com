@@ -73,7 +73,8 @@ html[data-theme=light] .llfw h1 .neon{color:#06716b;text-shadow:0 0 12px #00f5ff
 .llfw .chips a{text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:14px}
 .llfw .chips a:hover{border-color:var(--cy);color:var(--cy)}
 .llfw .chips b{color:var(--cy);font-family:"JetBrains Mono";font-weight:400;margin-right:6px}
-@media(max-width:860px){.llfw .hero{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:860px){.llfw .hero{grid-template-columns:minmax(0,1fr)}.llfw .hero .video{order:-1}}
+.llfw .video:has(iframe)>:not(iframe){display:none}
 .llfw h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:10px}
 .llfw .lede{color:var(--mute);margin:0 0 18px;max-width:68ch}
 .llfw .setup{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}

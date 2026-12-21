@@ -40,7 +40,19 @@ cheatsheet/*-mobile.pdf            phone cheat sheet (one column, 4 pages)
 cheatsheet/*-preview.png   preview image used on the page and README
 cheatsheet/logo-mark.png   cropped logo used in the PDF header
 CNAME                      custom domain for GitHub Pages
+tools/check.py             checks index.html before each push
+.githooks/pre-push         runs the check on git push
 ```
+
+## Checking the page before you push
+
+After cloning, turn on the push check once:
+
+```bash
+git config core.hooksPath .githooks
+```
+
+Every `git push` then runs `python3 tools/check.py`, which refuses the push if the HTML tags don't open and close in order, if the video box holds anything but the player, or if the lessons and chapter list fail to render in headless Chrome (a script error). Run it by hand any time.
 
 ## Rebuilding the cheat sheet
 
